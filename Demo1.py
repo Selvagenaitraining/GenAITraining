@@ -28,3 +28,7 @@
 a=10
 a//=3
 print(a)
+
+a = [1,22,3.4,True,'hello',3.4]
+a.append(20)
+print(a.append(20))
